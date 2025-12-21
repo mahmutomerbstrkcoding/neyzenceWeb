@@ -3,7 +3,7 @@
 # Learn more: https://iabtechlab.com/ads-txt/
 
 # Google AdMob
-google.com, pub-5090235826153988, DIRECT, f08c47fec0942fa0
+google.com, pub-9108955313128081, DIRECT, f08c47fec0942fa0
 
 # Additional ad networks can be added here following the same format:
 # domain.com, publisher-account-id, relationship-type, certification-authority-id
