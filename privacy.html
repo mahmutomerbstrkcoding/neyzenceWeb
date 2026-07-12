@@ -60,12 +60,12 @@
         <div class="container">
             <div class="legal-header">
                 <h1>Privacy Policy</h1>
-                <p class="legal-updated">Last updated: October 5, 2024</p>
+                <p class="legal-updated">Last updated: July 12, 2026</p>
             </div>
 
             <div class="legal-text">
                 <h2>1. Introduction</h2>
-                <p>Welcome to NeyzenCe. We respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
+                <p>Welcome to NeyzenCe. We respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application, including when you subscribe to Premium.</p>
 
                 <h2>2. Information We Collect</h2>
                 <h3>2.1 Personal Information</h3>
@@ -75,6 +75,7 @@
                     <li>Name (if provided)</li>
                     <li>Profile information</li>
                     <li>Authentication information from third-party providers (Google, Apple)</li>
+                    <li>Account identifier (your signed-in user ID used to sync progress and Premium entitlements)</li>
                 </ul>
 
                 <h3>2.2 Usage Information</h3>
@@ -95,14 +96,29 @@
                     <li>Language preferences</li>
                 </ul>
 
+                <h3>2.4 Subscription &amp; Purchase Information</h3>
+                <p>NeyzenCe offers optional <strong>auto-renewable Premium subscriptions</strong> (monthly, 3-month, and annual). There is no lifetime unlock product.</p>
+                <p><strong>Payment processing:</strong> Purchases are processed by Apple App Store or Google Play Store. We do <strong>not</strong> receive or store your full credit/debit card number, IBAN, or other payment instrument details.</p>
+                <p>In connection with subscriptions, we and our subscription provider may process limited purchase-related data, such as:</p>
+                <ul>
+                    <li>Subscription status (active, expired, canceled, billing retry, etc.)</li>
+                    <li>Product / plan identifiers (e.g., monthly, 3-month, annual)</li>
+                    <li>Purchase and renewal dates, expiration dates, and entitlement status</li>
+                    <li>Store transaction identifiers and related metadata provided by Apple, Google, or RevenueCat</li>
+                    <li>Association of the subscription with your NeyzenCe account (App User ID = your signed-in Supabase user ID)</li>
+                </ul>
+                <p>This information is used to unlock Premium features, restore purchases, prevent fraud/abuse, and provide customer support — not to charge your card ourselves.</p>
+
                 <h2>3. How We Use Your Information</h2>
                 <p>We use the collected information to:</p>
                 <ul>
                     <li>Provide and maintain the App's functionality</li>
                     <li>Personalize your learning experience</li>
                     <li>Track your progress and achievements</li>
+                    <li>Manage Premium subscriptions and entitlements</li>
+                    <li>Restore purchases across devices when you sign in</li>
                     <li>Improve our services and develop new features</li>
-                    <li>Provide customer support</li>
+                    <li>Provide customer support (including billing/access questions)</li>
                     <li>Send important notifications about the App</li>
                     <li>Analyze usage patterns to enhance user experience</li>
                 </ul>
@@ -110,7 +126,8 @@
                 <h2>4. Information Sharing</h2>
                 <p>We do not sell, trade, or otherwise transfer your personal information to third parties, except in the following circumstances:</p>
                 <ul>
-                    <li><strong>Service Providers:</strong> We may share information with trusted third-party services that help us operate the App (analytics, authentication, cloud storage)</li>
+                    <li><strong>Service Providers:</strong> We may share information with trusted third-party services that help us operate the App (authentication, backend, analytics, subscription management)</li>
+                    <li><strong>App Stores:</strong> Apple and Google process payments and may share limited purchase confirmation data needed to verify subscriptions</li>
                     <li><strong>Legal Requirements:</strong> When required by law or to protect our rights</li>
                     <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or sale of assets</li>
                 </ul>
@@ -118,18 +135,20 @@
                 <h2>5. Third-Party Services</h2>
                 <p>Our App integrates with several third-party services:</p>
                 <ul>
-                    <li><strong>Supabase:</strong> For backend services and user authentication</li>
-                    <li><strong>Google Sign-In:</strong> For authentication (subject to Google's Privacy Policy)</li>
-                    <li><strong>Apple Sign-In:</strong> For authentication (subject to Apple's Privacy Policy)</li>
-                    <li><strong>Mixpanel:</strong> For analytics (subject to Mixpanel's Privacy Policy)</li>
+                    <li><strong>Supabase:</strong> Backend services and user authentication; your account user ID is used as the subscription App User ID</li>
+                    <li><strong>Google Sign-In:</strong> Authentication (subject to Google's Privacy Policy)</li>
+                    <li><strong>Apple Sign-In:</strong> Authentication (subject to Apple's Privacy Policy)</li>
+                    <li><strong>Apple App Store / Google Play:</strong> In-app subscription billing and payment processing (subject to Apple’s and Google’s policies)</li>
+                    <li><strong>RevenueCat:</strong> Subscription status, restore purchases, and entitlement management via the RevenueCat SDK (<code>purchases_flutter</code>). RevenueCat may process subscription and transaction metadata linked to your App User ID (subject to <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat’s Privacy Policy</a>)</li>
+                    <li><strong>Mixpanel:</strong> Analytics (subject to Mixpanel's Privacy Policy)</li>
                 </ul>
                 <p>Please review the privacy policies of these services as they may collect and use information independently.</p>
 
                 <h2>6. Data Security</h2>
-                <p>We implement appropriate security measures to protect your information against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet is 100% secure.</p>
+                <p>We implement appropriate security measures to protect your information against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet is 100% secure. Payment card data is handled by Apple or Google, not by NeyzenCe servers.</p>
 
                 <h2>7. Data Retention</h2>
-                <p>We retain your personal information only as long as necessary to provide our services and comply with legal obligations. You may request account deletion at any time.</p>
+                <p>We retain your personal information only as long as necessary to provide our services and comply with legal obligations. Subscription and entitlement records may be retained as needed to verify purchases, prevent abuse, and meet accounting or legal requirements. You may request account deletion at any time; note that canceling a store subscription is separate and must be done in the App Store or Google Play.</p>
 
                 <h2>8. Your Rights</h2>
                 <p>Depending on your location, you may have the following rights:</p>
@@ -142,10 +161,10 @@
                 </ul>
 
                 <h2>9. Children's Privacy</h2>
-                <p>Our App is not intended for children under 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected such information, we will delete it promptly.</p>
+                <p>Our App is not intended for children under 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected such information, we will delete it promptly. Purchases by minors should be made only with parental or guardian consent in accordance with store rules.</p>
 
                 <h2>10. International Data Transfers</h2>
-                <p>Your information may be transferred to and processed in countries other than your own. We ensure appropriate safeguards are in place for such transfers.</p>
+                <p>Your information may be transferred to and processed in countries other than your own (including by Apple, Google, Supabase, and RevenueCat). We ensure appropriate safeguards are in place for such transfers where required.</p>
 
                 <h2>11. Cookies and Similar Technologies</h2>
                 <p>Our App may use cookies and similar technologies to enhance functionality and collect usage information. You can control cookie settings through your device preferences.</p>
@@ -163,14 +182,14 @@
 
                 <h2>14. Regional Compliance</h2>
                 <h3>14.1 European Union (GDPR)</h3>
-                <p>If you are in the EU, you have additional rights under the General Data Protection Regulation, including the right to file a complaint with your local data protection authority.</p>
+                <p>If you are in the EU, you have additional rights under the General Data Protection Regulation, including the right to file a complaint with your local data protection authority. Processing of subscription metadata is necessary to perform the contract for Premium access and to provide the App’s features you request.</p>
 
                 <h3>14.2 California (CCPA)</h3>
-                <p>California residents may have specific rights regarding their personal information. Please contact us for more information about exercising these rights.</p>
+                <p>California residents may have specific rights regarding their personal information. Please contact us for more information about exercising these rights. We do not sell your personal information.</p>
 
                 <div class="legal-signature">
                     <p><strong>NeyzenCe Team</strong></p>
-                    <p>October 5, 2024</p>
+                    <p>July 12, 2026</p>
                 </div>
             </div>
         </div>
@@ -204,6 +223,14 @@
                 <div class="faq-item">
                     <h3>How do you protect children's privacy?</h3>
                     <p>NeyzenCe follows strict COPPA guidelines for users under 13. We require parental consent and collect minimal data for children. Parents can review, modify, or delete their child's data at any time.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Do you store my card or payment details?</h3>
+                    <p>No. Premium subscriptions are billed by Apple App Store or Google Play. NeyzenCe never receives your full card number or IBAN. We only receive subscription status and related metadata (via RevenueCat) so we can unlock Premium for your account.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is RevenueCat used for?</h3>
+                    <p>RevenueCat manages subscription status, restore purchases, and entitlements. Your App User ID is your signed-in Supabase user ID, so Premium stays linked to your NeyzenCe account across devices.</p>
                 </div>
             </div>
         </div>
@@ -374,7 +401,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 NeyzenCe. All rights reserved. All musical content by Neyzen Cemil Baštürk.</p>
+                <p>&copy; 2024 NeyzenCe. All rights reserved. All musical content by Neyzen Cemil Baştürk.</p>
             </div>
         </div>
     </footer>
