@@ -20,7 +20,15 @@
         <lastmod>2026-12-25</lastmod>
     </url>
     <url>
+        <loc>https://neyzence.com/gizlilik.html</loc>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/gizlilik.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/privacy.html"/>
+    </url>
+    <url>
         <loc>https://neyzence.com/privacy.html</loc>
-        <lastmod>2026-12-25</lastmod>
+        <lastmod>2026-12-26</lastmod>
+        <xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/gizlilik.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/privacy.html"/>
     </url>
 </urlset>
