@@ -1,55 +1,31 @@
 {
-    "name": "NeyzenCe - Ney Öğren | Ney Dinle | Ney Enstrümanı Eğitimi",
+    "name": "NeyzenCe: Ney öğren",
     "short_name": "NeyzenCe",
-    "description": "NeyzenCe ile ney öğren! Ney dinle, ney notaları öğren, ney nasıl üflenir ve ney nasıl tutulur videolarıyla.",
+    "description": "Neyzen Cemil Baştürk’le ney üflemeyi öğren.",
     "start_url": "/",
     "display": "standalone",
-    "background_color": "#F5F3EF",
-    "theme_color": "#8B4513",
-    "orientation": "portrait-primary",
-    "lang": "en",
+    "background_color": "#141211",
+    "theme_color": "#141211",
+    "orientation": "any",
+    "lang": "tr",
     "dir": "ltr",
     "scope": "/",
     "icons": [
         {
-            "src": "assets/images/icon.png",
+            "src": "/assets/images/icon-192.png",
             "sizes": "192x192",
-            "type": "image/png",
-            "purpose": "any maskable"
+            "type": "image/png"
         },
         {
-            "src": "assets/images/icon_transparent.png",
+            "src": "/assets/images/icon-512.png",
             "sizes": "512x512",
-            "type": "image/png",
-            "purpose": "any maskable"
+            "type": "image/png"
         }
     ],
-    "categories": ["education", "music", "lifestyle"],
-    "shortcuts": [
-        {
-            "name": "Features",
-            "short_name": "Features",
-            "description": "View NeyzenCe app features",
-            "url": "/#features",
-            "icons": [
-                {
-                    "src": "assets/images/icon.png",
-                    "sizes": "96x96"
-                }
-            ]
-        },
-        {
-            "name": "Download",
-            "short_name": "Download",
-            "description": "Download NeyzenCe app",
-            "url": "/#download",
-            "icons": [
-                {
-                    "src": "assets/images/icon.png",
-                    "sizes": "96x96"
-                }
-            ]
-        }
+    "categories": [
+        "education",
+        "music",
+        "lifestyle"
     ],
     "related_applications": [
         {
@@ -59,7 +35,8 @@
         },
         {
             "platform": "itunes",
-            "url": "https://apps.apple.com/app/neyzence"
+            "url": "https://apps.apple.com/app/id6747272173",
+            "id": "6747272173"
         }
     ],
     "prefer_related_applications": true
