@@ -46,6 +46,11 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
 
 [[headers]]
+  for = "/assets/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
   # Fonts keep their names and contents. Pictures below; styles and scripts
   # are edited in place, so browsers must ask for them again.
   for = "/assets/fonts/*"
