@@ -1,34 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-    <url>
-        <loc>https://neyzence.com/</loc>
-        <lastmod>2026-12-25</lastmod>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/en/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://neyzence.com/"/>
-    </url>
-    <url>
-        <loc>https://neyzence.com/en/</loc>
-        <lastmod>2026-12-25</lastmod>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/en/"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://neyzence.com/"/>
-    </url>
-    <url>
-        <loc>https://neyzence.com/terms.html</loc>
-        <lastmod>2026-12-25</lastmod>
-    </url>
-    <url>
-        <loc>https://neyzence.com/gizlilik.html</loc>
-        <lastmod>2026-12-26</lastmod>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/gizlilik.html"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/privacy.html"/>
-    </url>
-    <url>
-        <loc>https://neyzence.com/privacy.html</loc>
-        <lastmod>2026-12-26</lastmod>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/gizlilik.html"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/privacy.html"/>
-    </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://neyzence.com/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://neyzence.com/"/></url>
+<url><loc>https://neyzence.com/en/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://neyzence.com/"/></url>
+<url><loc>https://neyzence.com/yazilar/ney-sesi-dudak-nefes-aci/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/ney-akordu/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/ney-nasil-yapilir/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/ney-kamisi-ve-yaglama/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/neyde-ses-kaybi/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/ney-ne-ogretir/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/sabir-ask-ve-ney/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/ney-ile-insan/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/neyzenlerde-denge-kaybi/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/nota-ve-tavir/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/taksim-nasil-yapilir/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/renkler-ve-makamlar/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/sanat-taklit-ve-tahkik/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/sanatin-tekamulu/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/yazilar/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/ney-nasil-calinir/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/ney-nasil-calinir/"/><xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/en/how-to-play-the-ney/"/></url>
+<url><loc>https://neyzence.com/ney-bakimi/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/ney-bakimi/"/><xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/en/ney-care/"/></url>
+<url><loc>https://neyzence.com/ney-dinle/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/neyzen-nedir/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/cemil-basturk/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://neyzence.com/en/how-to-play-the-ney/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/ney-nasil-calinir/"/><xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/en/how-to-play-the-ney/"/></url>
+<url><loc>https://neyzence.com/en/ney-care/</loc><lastmod>2026-12-31</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/ney-bakimi/"/><xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/en/ney-care/"/></url>
+<url><loc>https://neyzence.com/terms.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://neyzence.com/gizlilik.html</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/gizlilik.html"/><xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/privacy.html"/></url>
+<url><loc>https://neyzence.com/privacy.html</loc><lastmod>2026-12-26</lastmod><xhtml:link rel="alternate" hreflang="tr" href="https://neyzence.com/gizlilik.html"/><xhtml:link rel="alternate" hreflang="en" href="https://neyzence.com/privacy.html"/></url>
 </urlset>

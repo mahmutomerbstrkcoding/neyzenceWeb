@@ -6,6 +6,10 @@ repository (`docs/WEB_LAUNCH_RUNBOOK.md` there describes publishing both).
 
 - `index.html` Turkish home page, `en/index.html` English. Change both.
 - `privacy.html`, `terms.html` legal texts (English).
+- `ney-nasil-calinir/`, `ney-bakimi/`, `ney-dinle/`, `neyzen-nedir/`,
+  `cemil-basturk/`, `yazilar/`, `en/how-to-play-the-ney/`, `en/ney-care/` and
+  `sitemap.xml` are written by `tools/site_pages/build.py` in the NeyzenCe
+  repository. Change them there, not here.
 - `assets/css/sahne.css`, `assets/js/sahne.js` used by every page.
 - `app-ads.txt` belongs to AdMob; do not remove it.
 - `styles.css`, `script.js`, the Poppins fonts and the older pictures belong to
